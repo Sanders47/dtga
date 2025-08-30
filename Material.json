@@ -1,0 +1,817 @@
+{
+  "SaveName": "",
+  "GameMode": "",
+  "Date": "",
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "PlayerTurn": "",
+  "LuaScript": "",
+  "ObjectStates": [
+    {
+      "GUID": "04FD7",
+      "Name": "Infinite_Bag",
+      "Transform": {
+        "rotX": 7.00943943E-08,
+        "rotY": 6.182767E-09,
+        "rotZ": 1.67850573E-07,
+        "scaleX": 1,
+        "scaleY": 1,
+        "scaleZ": 1
+      },
+      "Nickname": "Magical Girl Polkhawk - Material Deck",
+      "Description": "",
+      "ColorDiffuse": {
+        "r": 0.224,
+        "g": 0.224,
+        "b": 0.667
+      },
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "MaterialIndex": -1,
+      "MeshIndex": -1,
+      "LuaScript": "",
+      "LuaScriptState": "",
+      "ContainedObjects": [
+        {
+          "GUID": "04FD8",
+          "Name": "Deck",
+          "Transform": {
+            "rotX": 360,
+            "rotY": 180,
+            "rotZ": 180,
+            "scaleX": 1.42055011,
+            "scaleY": 1,
+            "scaleZ": 1.42055011
+          },
+          "Nickname": "Magical Girl Polkhawk - Material Deck",
+          "Description": "",
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "LayoutGroupSortIndex": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": false,
+          "SidewaysCard": false,
+          "DeckIDs": [
+            10000,
+            10100,
+            10200,
+            10300,
+            10400,
+            10500,
+            10600,
+            10700,
+            10800,
+            10900,
+            11000,
+            11100
+          ],
+          "CustomDeck": {
+            "100": {
+              "FaceURL": "https://shoutatyourdecks.com/images/spirit-of-water-doa-alter.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "101": {
+              "FaceURL": "https://shoutatyourdecks.com/images/diana-aether-dilettante-dtrsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "102": {
+              "FaceURL": "https://shoutatyourdecks.com/images/polkhawk-bombastic-shot-alc.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "103": {
+              "FaceURL": "https://shoutatyourdecks.com/images/bombard-flarecannon-alc.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "104": {
+              "FaceURL": "https://shoutatyourdecks.com/images/penetrator-round-alcsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "105": {
+              "FaceURL": "https://shoutatyourdecks.com/images/flash-grenade-alcsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "106": {
+              "FaceURL": "https://shoutatyourdecks.com/images/plated-bullet-alcsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "107": {
+              "FaceURL": "https://shoutatyourdecks.com/images/quickdraw-piercer-alcsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "108": {
+              "FaceURL": "https://shoutatyourdecks.com/images/ranger-boots-dtrsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "109": {
+              "FaceURL": "https://shoutatyourdecks.com/images/seekers-aetherwing-dtrsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "110": {
+              "FaceURL": "https://shoutatyourdecks.com/images/tasershot-alcsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            },
+            "111": {
+              "FaceURL": "https://shoutatyourdecks.com/images/aquamirage-whisper-dtrsd.jpg",
+              "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+              "NumWidth": 1,
+              "NumHeight": 1,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "LuaScript": "",
+          "LuaScriptState": "",
+          "XmlUI": "",
+          "ContainedObjects": [
+            {
+              "GUID": "04FD9",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Spirit of Water",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10000,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "100": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/spirit-of-water-doa-alter.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDA",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Diana, Aether Dilettante",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10100,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "101": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/diana-aether-dilettante-dtrsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDB",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Polkhawk, Bombastic Shot",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10200,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "102": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/polkhawk-bombastic-shot-alc.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDC",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Bombard Flarecannon",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10300,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "103": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/bombard-flarecannon-alc.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDD",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Penetrator Round",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10400,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "104": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/penetrator-round-alcsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDE",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Flash Grenade",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10500,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "105": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/flash-grenade-alcsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FDF",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Plated Bullet",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10600,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "106": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/plated-bullet-alcsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FE0",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Quickdraw Piercer",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10700,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "107": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/quickdraw-piercer-alcsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FE1",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Ranger Boots",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10800,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "108": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/ranger-boots-dtrsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FE2",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Seeker\u0027s Aetherwing",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 10900,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "109": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/seekers-aetherwing-dtrsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FE3",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Tasershot",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 11000,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "110": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/tasershot-alcsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            },
+            {
+              "GUID": "04FE4",
+              "Name": "CardCustom",
+              "Transform": {
+                "rotX": 0,
+                "rotY": 0,
+                "rotZ": 0,
+                "scaleX": 1.42055011,
+                "scaleY": 1,
+                "scaleZ": 1.42055011
+              },
+              "Nickname": "Aquamirage Whisper",
+              "Description": "",
+              "GMNotes": "",
+              "ColorDiffuse": {
+                "r": 0.713235259,
+                "g": 0.713235259,
+                "b": 0.713235259
+              },
+              "LayoutGroupSortIndex": 0,
+              "Value": 0,
+              "Locked": false,
+              "Grid": true,
+              "Snap": true,
+              "IgnoreFoW": false,
+              "MeasureMovement": false,
+              "DragSelectable": true,
+              "Autoraise": true,
+              "Sticky": true,
+              "Tooltip": true,
+              "GridProjection": false,
+              "HideWhenFaceDown": true,
+              "Hands": true,
+              "CardId": 11100,
+              "SidewaysCard": false,
+              "CustomDeck": {
+                "111": {
+                  "FaceURL": "https://shoutatyourdecks.com/images/aquamirage-whisper-dtrsd.jpg",
+                  "BackURL": "https://shoutatyourdecks.com/images/card-back.jpg",
+                  "NumWidth": 1,
+                  "NumHeight": 1,
+                  "BackIsHidden": true,
+                  "UniqueBack": false,
+                  "Type": 0
+                }
+              },
+              "LuaScript": "",
+              "LuaScriptState": "",
+              "XmlUI": "",
+              "States": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
